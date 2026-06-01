@@ -5,7 +5,10 @@
       "Bash(unzip -l tlvstays.zip)",
       "Bash(unzip -q tlvstays.zip)",
       "Bash(grep -E \"\\\\.\\(tsx|ts|json\\)$\")",
-      "Bash(unzip -l /Users/ofril/tlvstays.zip)"
+      "Bash(unzip -l /Users/ofril/tlvstays.zip)",
+      "Bash(npm install *)",
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)"
     ]
   }
 }

@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pwd && ls -la ~/ | grep -i tl)",
+      "Bash(unzip -l tlvstays.zip)",
+      "Bash(unzip -q tlvstays.zip)",
+      "Bash(grep -E \"\\\\.\\(tsx|ts|json\\)$\")",
+      "Bash(unzip -l /Users/ofril/tlvstays.zip)"
+    ]
+  }
+}
